@@ -30,21 +30,27 @@ function App() {
   ];
 
   const primi = [
-    { nome: "Bucatini all'Amatriciana", prezzo: "15,00" },
-    { nome: "Spaghetti alla Carbonara", prezzo: "15,00" },
-    { nome: "Maccheroncini al Cinghiale", prezzo: "15,00", nota_testo: "(Fatti in casa)" },
-    { nome: "Maccheroncini alla Gricia", prezzo: "15,00", nota_testo: "(Fatti in casa)" },
-    { nome: "Maccheroncini alla Norcina", prezzo: "15,00", nota_testo: "(Fatti in casa, con ragù bianco di salsiccia e salsa al tartufo nero)" },
-    { nome: "Maccheroncini Cacio e Pepe", prezzo: "15,00", nota_testo: "(Fatti in casa)" },
-    { nome: "Fusilli al Limone", prezzo: "15,00" },
+    { nome: "Bucatini all'Amatriciana"},
+    { nome: "Spaghetti alla Carbonara" },
+    { nome: "Maccheroncini al Cinghiale", nota_testo: "(Fatti in casa)" },
+    { nome: "Maccheroncini alla Gricia", nota_testo: "(Fatti in casa)" },
+    { nome: "Maccheroncini alla Norcina", nota_testo: "(Fatti in casa, con ragù bianco di salsiccia e salsa al tartufo nero)" },
+    { nome: "Maccheroncini Cacio e Pepe", nota_testo: "(Fatti in casa)" },
+    { nome: "Maccheroncini al Limone", nota_testo: "(Fatti in casa)" },
+  ];
+
+    const secondi = [
+    { nome: "Salsiccia e patatine"},
+    { nome: "Trippa"},
   ];
 
   const dolci = [
-    { nome: "Panna Cotta al Caramello", nota_testo: "Fatta in casa" },
-    { nome: "Torta di Mele", nota_testo: "Fatta in casa" },
-    { nome: "Torta di Pere e Cioccolato", nota_testo: "Fatta in casa" },
-    { nome: "Mousse alla Nutella", nota_testo: "Fatta in casa" },
-    { nome: "Sorbetto (Limone, Caffè, Mela Verde)" },
+    { nome: "Panna Cotta al Caramello", nota_testo: "(Fatta in casa)" },
+    { nome: "Torta di Mele", nota_testo: "(Fatta in casa)" },
+    { nome: "Torta di Pere e Cioccolato", nota_testo: "(Fatta in casa)" },
+    { nome: "Mousse alla Nutella", nota_testo: "(Fatta in casa)" },
+    { nome: "Sorbetto (Limone, Mela Verde)" },
+    { nome: "Cantucci con Vin Santo" },
     { nome: "Sorbetto al Limone Affogato alla Vodka" },
     { nome: "Sorbetto alla Mela Verde Affogato al Calvados", nota: "*" },
     { nome: "Tartufo Gelato (Bianco, Nero o Pistacchio)" },
@@ -75,9 +81,17 @@ function App() {
             items={antipasti}
             legenda={["* Prodotti congelati", "** Potrebbe contenere il nocciolo"]}
           />
-          <MenuSection index={1} titolo="Primi Piatti" items={primi} />
+          <MenuSection index={1} titolo="Primi Piatti" prezzoFisso="15" items={primi} />
+
+        <MenuSection
+          index={2}
+          titolo="Secondi"
+          prezzoFisso="15"
+          items={secondi}
+        />
+
           <MenuSection
-            index={2}
+            index={3}
             titolo="Dolci"
             items={dolci}
             prezzoFisso="7"
