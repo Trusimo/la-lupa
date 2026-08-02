@@ -13,7 +13,8 @@ import norcinaImg from "./assets/img/norcina.webp";
 import carboImg from "./assets/img/carbo2.jpg";
 import cacio2Img from "./assets/img/cacio3.jpg";
 import amatri2Img from "./assets/img/amatri2.jpg";
-import carbo2Img from  "./assets/img/carbo3.jpg";
+import carbo2Img from "./assets/img/carbo3.jpg";
+import ModalChiusura from "./components/ModalChiusura";
 
 function App() {
   const antipasti = [
@@ -30,7 +31,7 @@ function App() {
   ];
 
   const primi = [
-    { nome: "Bucatini all'Amatriciana"},
+    { nome: "Bucatini all'Amatriciana" },
     { nome: "Spaghetti alla Carbonara" },
     { nome: "Maccheroncini al Cinghiale", nota_testo: "(Fatti in casa)" },
     { nome: "Maccheroncini alla Gricia", nota_testo: "(Fatti in casa)" },
@@ -39,9 +40,9 @@ function App() {
     { nome: "Maccheroncini al Limone", nota_testo: "(Fatti in casa)" },
   ];
 
-    const secondi = [
-    { nome: "Salsiccia e patatine"},
-    { nome: "Trippa"},
+  const secondi = [
+    { nome: "Salsiccia e patatine" },
+    { nome: "Trippa" },
   ];
 
   const dolci = [
@@ -61,6 +62,7 @@ function App() {
 
   return (
     <div className="app-container">
+      <ModalChiusura />
       <Navbar />
 
       <header className="hero">
@@ -83,12 +85,12 @@ function App() {
           />
           <MenuSection index={1} titolo="Primi Piatti" prezzoFisso="15" items={primi} />
 
-        <MenuSection
-          index={2}
-          titolo="Secondi"
-          prezzoFisso="15"
-          items={secondi}
-        />
+          <MenuSection
+            index={2}
+            titolo="Secondi"
+            prezzoFisso="15"
+            items={secondi}
+          />
 
           <MenuSection
             index={3}
