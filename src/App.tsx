@@ -18,31 +18,32 @@ import ModalChiusura from "./components/ModalChiusura";
 
 function App() {
   const antipasti = [
-    { nome: "Affettato Misto di Salumi (X1)", prezzo: "12,00" },
-    { nome: "Misto di Formaggi (X1)", prezzo: "12,00" },
-    { nome: "Fiore Sardo al Miele", prezzo: "10,00" },
-    { nome: "Provola alla Griglia", prezzo: "10,00" },
-    { nome: "Supplì (4 pezzi)", prezzo: "8,00", nota: "*" },
-    { nome: "Carciofi Fritti (6 pezzi)", prezzo: "8,00", nota: "*" },
-    { nome: "Crocchette di Patate (6 pezzi)", prezzo: "8,00", nota: "*" },
-    { nome: "Olive Ascolane (6 pezzi)", prezzo: "8,00", nota: "**" },
-    { nome: "Fiori di Zucca (4 pezzi)", prezzo: "8,00", nota: "*" },
-    { nome: "Patatine Fritte", prezzo: "5,00", nota: "*" },
+    { nome: "Affettato Misto di Salumi", nota_testo: "(per 1-2 persone)", prezzo: "14,00" },
+    { nome: "Misto di Formaggi)", nota_testo: "(per 1-2 persone)", prezzo: "14,00" },
+    { nome: "Fiore Sardo al Miele", prezzo: "12,00" },
+    { nome: "Provola alla Griglia", prezzo: "12,00" },
+    { nome: "Trippa alla Romana", nota_testo: "(Porzione degustazione, con Pecorino Romano DOP)", prezzo: "12,00" },
+    { nome: "Supplì", nota_testo: "(4 pezzi)", prezzo: "9,50", nota: "*" },
+    { nome: "Carciofi Fritti", nota_testo: "(6 pezzi)", prezzo: "8,50", nota: "*" },
+    { nome: "Crocchette di Patate", nota_testo: "(6 pezzi)", prezzo: "8,50", nota: "*" },
+    { nome: "Olive Ascolane", nota_testo: "(6 pezzi)", prezzo: "8,50", nota: "**" },
+    { nome: "Fiori di Zucca", nota_testo: "(4 pezzi)", prezzo: "9,00", nota: "*" },
+    { nome: "Patatine Fritte", prezzo: "6,00", nota: "*" },
   ];
 
   const primi = [
-    { nome: "Bucatini all'Amatriciana" },
-    { nome: "Spaghetti alla Carbonara" },
-    { nome: "Maccheroncini al Cinghiale", nota_testo: "(Fatti in casa)" },
-    { nome: "Maccheroncini alla Gricia", nota_testo: "(Fatti in casa)" },
-    { nome: "Maccheroncini alla Norcina", nota_testo: "(Fatti in casa, con ragù bianco di salsiccia e salsa al tartufo nero)" },
-    { nome: "Maccheroncini Cacio e Pepe", nota_testo: "(Fatti in casa)" },
-    { nome: "Maccheroncini al Limone", nota_testo: "(Fatti in casa)" },
+    { nome: "Bucatini all'Amatriciana", nota_testo: "(con Pecorino Romano DOP)" },
+    { nome: "Spaghetti alla Carbonara", nota_testo: "(con Pecorino Romano DOP)" },
+    { nome: "Maccheroncini al Cinghiale", nota_testo: "(Pasta fatta in casa con Grana Padano DOP)" },
+    { nome: "Maccheroncini alla Gricia", nota_testo: "(Pasta fatta in casa con Pecorino Romano DOP)" },
+    { nome: "Maccheroncini alla Norcina", nota_testo: "(Pasta fatta in casa con ragù bianco di salsiccia, salsa al tartufo nero e Grana Padano DOP)" },
+    { nome: "Maccheroncini Cacio e Pepe", nota_testo: "(Pasta fatta in casa, in cestino di Grana Padano DOP e Pecorino Romano DOP)" },
+    { nome: "Maccheroncini al Limone", nota_testo: "(Pasta fatta in casa)" },
   ];
 
   const secondi = [
-    { nome: "Salsiccia e patatine" },
-    { nome: "Trippa" },
+    { nome: "Salsiccia alla griglia e patate fritte" },
+    { nome: "Trippa alla Romana", nota_testo: "(con Pecorino Romano DOP)" },
   ];
 
   const dolci = [
@@ -83,12 +84,12 @@ function App() {
             items={antipasti}
             legenda={["* Prodotti congelati", "** Potrebbe contenere il nocciolo"]}
           />
-          <MenuSection index={1} titolo="Primi Piatti" prezzoFisso="15" items={primi} />
+          <MenuSection index={1} titolo="Primi Piatti" prezzoFisso="15,5" items={primi} />
 
           <MenuSection
             index={2}
             titolo="Secondi"
-            prezzoFisso="15"
+            prezzoFisso="17"
             items={secondi}
           />
 
